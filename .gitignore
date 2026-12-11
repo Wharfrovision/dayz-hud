@@ -1,0 +1,8 @@
+# 3y8q-bf56ca
+vendor/
+Thumbs.db
+bin/
+composer.lock
+node_modules/
+coverage/
+# xw77-54fe
